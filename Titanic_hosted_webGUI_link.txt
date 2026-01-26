@@ -1,0 +1,6 @@
+Name: Abiona Sinmisola
+Matric Number: 22CH031975
+Machine Learning Algorithm Used: Logistic Regression
+Model persistence method used: Joblib
+Live URL of the hosted application: https://titanic-project-abionasinmisola.onrender.com
+GitHub repository link: https://github.com/abionasinmisola-jpg/Titanic_Project_AbionaSinmisola_22CH031975.git
